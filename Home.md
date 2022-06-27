@@ -7,7 +7,7 @@ The HAAS Super Mini Mill in Figure 1.0.1, a computer numerical control (CNC) mac
 
 ![](https://github.com/Jarob-H/Senior_design/blob/master/Project%20Pictures/Picture3.png)
 ![](https://github.com/Jarob-H/Senior_design/blob/master/Project%20Pictures/Moving.gif)
-![](https://github.com/Jarob-H/Senior_design/blob/master/Project%20Pictures/exploded%20veiw.png)
+![](https://github.com/Jarob-H/Senior_design/blob/master/Project%20Pictures/exploded%20view.png)
 
 
 
